@@ -1,6 +1,6 @@
 # Computer Vision Demos
 
-These are some simple computer vision demos I put together at one point. Do they do anything impressive? Not really. Are they good starter templates for doing more interesting things? Yeah probably. I originally made these for students to reference and then touched them up further into their current state.
+These are some simple computer vision demos I put together at one point. Do they do anything impressive? Not really. Are they good starter templates for doing more interesting things? Yeah, probably. I originally made these for students to reference and then touched them up further into their current state.
 
 ## Setup
 
@@ -8,9 +8,11 @@ These demos were tested with python 3.12.9 and OpenCV 4.11.0. If you use other v
 
 You'll also need to grab copies of `haarcascade_frontalface_default.xml` and `lbfmodel.yaml` for face localization and face landmark detection, respectively. They exist online. I believe in your ability to find them. Put them in the same directory as the demo scripts once you get them.
 
+These demos were set up for my PC and have some relevant camera property code. You might need to fix the camera codec and play around with the exposure to make the demos work well for you.
+
 ## Motion Detection
 
-Behold, `motion_detection.py`! This demo shows off how simple adaptive background subtraction works and there are some changeable parameters to play with in real time. Currently it's using grayscale images for doing background subtraciton, but you could use any channel or combination of channels, really. Feel free to tinker. That's what these are here for.
+Behold, `motion_detection.py`! This demo shows off how simple adaptive background subtraction works and there are some changeable parameters to play with in real time. Currently it's using grayscale images for doing background subtraction, but you could use any channel or combination of channels, really. Feel free to tinker. That's what these are here for.
 
 ## Face Detection
 
